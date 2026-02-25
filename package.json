@@ -1,0 +1,11 @@
+{
+  "name": "lista-tareas",
+  "version": "1.0.0",
+  "description": "App de lista de tareas con Ionic y Capacitor",
+  "main": "index.html",
+  "dependencies": {
+    "@capacitor/android": "^8.1.0",
+    "@capacitor/cli": "^8.1.0",
+    "@capacitor/core": "^8.1.0"
+  }
+}
