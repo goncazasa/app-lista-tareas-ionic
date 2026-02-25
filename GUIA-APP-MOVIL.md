@@ -3,6 +3,58 @@
 
 ---
 
+## Paso 0 — Descarga el proyecto en tu ordenador
+
+> **¿Qué es GitHub?** Es una web donde los programadores guardan su código para poder compartirlo. El proyecto de la app ya está subido ahí. Solo tienes que "descargarlo" con un comando, y eso se llama **clonar**.
+
+Sigue estos pasos exactamente en orden:
+
+### 0.1 — Instala Git
+
+Git es la herramienta que permite descargar el proyecto desde GitHub.
+
+1. Entra en **[git-scm.com/download/win](https://git-scm.com/download/win)**
+2. Se descarga el instalador automáticamente
+3. Ejecútalo y deja **todo en los valores por defecto** (pulsa "Next" en todo)
+4. Al terminar, cierra y vuelve a abrir VS Code
+
+### 0.2 — Descarga el proyecto
+
+1. Crea una carpeta en tu ordenador donde quieras guardar el proyecto (por ejemplo en `Documentos`)
+2. En VS Code, abre esa carpeta: menú **File → Open Folder...**
+3. Abre el terminal de VS Code: menú **Terminal → New Terminal**
+4. Escribe exactamente este comando y pulsa Enter:
+
+```bash
+git clone https://github.com/goncazasa/app-lista-tareas-ionic.git
+```
+
+5. Verás cómo se descarga todo el proyecto. Al terminar aparece algo como:
+   ```
+   Cloning into 'app-lista-tareas-ionic'...
+   done.
+   ```
+
+### 0.3 — Entra en la carpeta del proyecto
+
+Escribe este comando y pulsa Enter:
+
+```bash
+cd app-lista-tareas-ionic
+```
+
+### 0.4 — Instala las herramientas del proyecto
+
+```bash
+npm install
+```
+
+Esto descarga las herramientas que necesita el proyecto (puede tardar 1-2 minutos). Al terminar ya puedes seguir con el resto de la guía.
+
+> **¿Qué acabas de hacer?** Has descargado una copia exacta del proyecto en tu ordenador. A partir de aquí puedes modificarlo como quieras: los cambios solo afectan a tu copia.
+
+---
+
 ## Antes de empezar: ¿qué necesitas tener instalado?
 
 | Herramienta | Para qué sirve | Dónde descargarlo |
